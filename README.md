@@ -1,6 +1,6 @@
 # CHIP-8 Emulator
 
-A CHIP-8 emulator written in C++20.
+A CHIP-8 emulator written in C (C17) with SDL3.
 
 > Work in progress.
 
